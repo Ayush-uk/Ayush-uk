@@ -83,6 +83,6 @@ I'm a Full-Stack & GenAI engineer from India 🇮🇳 — I build end-to-end AI-
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Ayush-uk&color=7C3AED&style=flat-square&label=profile+views)
 
-*Always open to something exciting — let's connect.*
+*Always open to something exciting — let's connect...*
 
 </div>
